@@ -1,0 +1,82 @@
+[
+  {
+    "id": "p1",
+    "cohortId": "vibe-2",
+    "title": "AI 여행 플래너",
+    "author": "김지훈",
+    "url": "https://ai-travel-planner.vercel.app",
+    "category": "ai",
+    "description": "AI가 맞춤형 여행 일정을 자동으로 생성해주는 서비스",
+    "createdAt": "2025-05-10"
+  },
+  {
+    "id": "p2",
+    "cohortId": "vibe-2",
+    "title": "중고거래 마켓",
+    "author": "이수빈",
+    "url": "https://second-market.vercel.app",
+    "category": "commerce",
+    "description": "동네 기반 중고 물품 거래 플랫폼",
+    "createdAt": "2025-05-12"
+  },
+  {
+    "id": "p3",
+    "cohortId": "vibe-2",
+    "title": "운동 루틴 트래커",
+    "author": "박민준",
+    "url": "https://workout-tracker.vercel.app",
+    "category": "dashboard",
+    "description": "헬스장 운동 기록 및 통계 대시보드",
+    "createdAt": "2025-05-14"
+  },
+  {
+    "id": "p4",
+    "cohortId": "vibe-2",
+    "title": "퀴즈 배틀 게임",
+    "author": "최유나",
+    "url": "https://quiz-battle.vercel.app",
+    "category": "game",
+    "description": "실시간 멀티플레이어 퀴즈 게임",
+    "createdAt": "2025-05-15"
+  },
+  {
+    "id": "p5",
+    "cohortId": "vibe-2",
+    "title": "레시피 공유 SNS",
+    "author": "정다은",
+    "url": "https://recipe-sns.vercel.app",
+    "category": "webapp",
+    "description": "나만의 레시피를 공유하고 소통하는 SNS",
+    "createdAt": "2025-05-16"
+  },
+  {
+    "id": "p6",
+    "cohortId": "vibe-2",
+    "title": "포트폴리오 사이트",
+    "author": "강현우",
+    "url": "https://portfolio-hyunwoo.vercel.app",
+    "category": "portfolio",
+    "description": "개발자 개인 포트폴리오 & 블로그",
+    "createdAt": "2025-05-17"
+  },
+  {
+    "id": "p7",
+    "cohortId": "vibe-3",
+    "title": "독서 기록 앱",
+    "author": "윤서연",
+    "url": "https://book-log.vercel.app",
+    "category": "webapp",
+    "description": "읽은 책을 기록하고 리뷰를 공유하는 앱",
+    "createdAt": "2025-11-05"
+  },
+  {
+    "id": "p8",
+    "cohortId": "vibe-3",
+    "title": "AI 면접 코치",
+    "author": "임재원",
+    "url": "https://ai-interview-coach.vercel.app",
+    "category": "ai",
+    "description": "AI가 면접 연습을 도와주고 피드백을 제공",
+    "createdAt": "2025-11-08"
+  }
+]
